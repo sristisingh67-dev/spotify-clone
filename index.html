@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title> 
+        <link rel="stylesheet" href="style.css">  
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="app">
+        <header class="navbar">
+            <div class="left-nav">
+            <div class="spotify-logo">
+                <i class="fa-brands fa-spotify"></i>
+            </div>
+            <div class="Home-icon">
+                <i class="fa-solid fa-house"></i>
+            </div>
+            <div class="search-bar">
+                <i class="fa-solid fa magnify-glass"></i>
+                <input type="text" placeholder="What do you want to play?">
+                <div class="search-divider"></div>
+                <i class="fa-solid fa-box-archive"></i>
+                </div>
+            </div>
+            <div class="right-nav">
+                <a href="#">Premium</a>
+                <a href="#">Support</a>
+                <a href="#">Download</a>
+                <button class="signup-btn">Sign up</button>
+                <button class="login-btn">Log in</button>
+            </div>
+        </header>
+        <div class="main">
+            <aside class="sidebar">
+                <div class="library-header">
+                    <h2>Your Library</h2>
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+                <div class="playlist-card">
+                    <h3>Create your first playlist</h3>
+                    <p>It's easy, we'll help you.</p>
+                    <button>Create playlist</button>
+                </div>
+                <div class="sidebar-links">
+                    <a href="#">Legal</a>
+                    <a href="#">Safety & Privacy Center</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Cookies</a>
+                    <a href="#">About Ads</a>
+                    <a href="#">Accessibility</a>
+                </div>
+                <button class="language-btn">
+                    <i class="fa-solid fa-globe"></i> 
+                    English
+                </button>
+            </aside>
+            <section class="content">
+                <div class="content-header">
+                    <h1>Trending songs</h1>
+                    <a href="#">Show all</a>
+                </div>
+                <div class="song-row">
+                    <div class="song-card">
+                         <img src="./images/kath lagda.png" alt="Kath Lagda" class="song-img">
+                         <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Kath Lagda</h3>
+                        <p>Navaan Sandhu,Dhanda Nyoliwala</p>
+                    </div>
+                    <div class="song-card">
+                        <img src="./images/inaam.png" alt="Inaam" class="song-img">
+                        <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Inaam</h3>
+                        <p>Jasleen Royal,Badshah</p>
+                    </div>
+                    <div class="song-card">
+                         <img src="./images/finding her.png" alt="Finding Her" class="song-img">
+                         <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                         <h3>Finding Her</h3>
+                        <p>Kushagra , Bharath,Saaheal</p>
+                    </div>
+                    <div class="song-card">
+                         <img src="./images/Aarzu.png" alt="Aarzu" class="song-img">
+                         <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Aarzu</h3>
+                        <p>Asim Azhar, Noor Khan</p>
+                    </div>
+                    <div class="song-card">
+                         <img src="./images/sadi sun.png" alt="sadi sun" class="song-img">
+                         <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Sadi Sun</h3>
+                        <p>Harsh Nussi</p>
+                    </div>
+                     <div class="song-card">
+                         <img src="./images/jhol.png" alt="jhol" class="song-img">
+                         <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Jhol</h3>
+                        <p>Maanu,Annural Khalid </p>
+                    </div>
+                </div>
+                <div class="content-header second-section">
+                    <h1> Popular artists</h1>
+                    <a href="#">Show all</a>
+                </div>
+                <div class="artist-row">
+                    <div class="artist-card">
+                        <img src="./images/pritam.png" class="artist-img">
+                        <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Pritam</h3>
+                        <p>Artist</p>
+                    </div>
+                    <div class="artist-card">
+                        <img src="./images/AR Rehman.png" class="artist-img">
+                        <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>A.R.Rehman</h3>
+                        <p>Artist</p>
+                    </div>
+                    <div class="artist-card">
+                        <img src="./images/Arijit Singh.png" class="artist-img">
+                        <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Arijit Singh</h3>
+                        <p>Artist</p>
+                    </div>
+                    <div class="artist-card">
+                        <img src="./images/Sachin-Jigar.png" class="artist-img">
+                        <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Sachin-Jigar</h3>
+                        <p>Artist</p>
+                    </div>
+                    <div class="artist-card">
+                        <img src="./images/Atif Aslam.png" class="artist-img">
+                        <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Atif Aslam</h3>
+                        <p>Artist</p>
+                    </div>
+                </div>
+                <div class="content-header second-section">
+                    <h1>Popular albums and singles</h1>
+                    <a href="#">Show all</a>
+                </div>
+                <div class="song-row">
+                    <div class="song-card">
+                          <img src="./images/aashiqui2.png" class="song-img">
+                          <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Aashiqui 2</h3>  
+                        <p>Mithoon,Ankit Tiwari</p>
+                    </div>
+                    <div class="song-card">
+                          <img src="./images/yeh jawani hai deewani.png" class="song-img">
+                          <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Yeh Jawani Hai Deewani</h3>  
+                        <p>Pritam</p>
+                    </div>
+                    <div class="song-card">
+                          <img src="./images/sanam teri kasam.png" class="song-img">
+                          <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Sanam Teri Kasam</h3>  
+                        <p>Himesh Reshammiya,Sameer Anjan</p>
+                    </div>
+                    <div class="song-card">
+                          <img src="./images/Young Goat.png" class="song-img">
+                          <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Young G.O.A.T</h3>  
+                        <p>Cheema Y,Gur Sidhu</p>
+                    </div> 
+                    <div class="song-card">
+                          <img src="./images/arjit love.png" class="song-img">
+                          <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Unlimited love Songs
+                            -Arijit Singh
+                        </h3>  
+                        <p>Arijit Singh</p>
+                    </div>
+                    <div class="song-card">
+                          <img src="./images/Karan Aujla.png" class="song-img">
+                          <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Making Memories</h3>  
+                        <p>Karan Aujla,Ikky</p>
+                    </div>       
+                </div>
+                <div class="content-header second-section">
+                    <h1>Popular Radio</h1>
+                    <a href="#">Show all</a>
+                </div>
+                <div class="song-row">
+                    <div class="song-card">
+                     <img src="./images/arijit radio.png" class="song-img" alt="Arijit Singh Radio"> 
+                     <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Arijit Singh Radio</h3>
+                        <p>With Pritam, Atif Aslam,Vishal-Shekhar</p>
+                    </div>
+                    <div class="song-card">
+                     <img src="./images/kk radio.png" class="song-img" alt="K.K. Radio"> 
+                     <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>K.K. Radio</h3>
+                        <p>With Pritam, Vishal-Shekhar, Mohit Chauhan</p>
+                    </div>
+                    <div class="song-card">
+                     <img src="./images/Shreya radio.png" class="song-img" alt="Shreya Ghoshal Radio">
+                     <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div> 
+                        <h3>Shreya Ghoshal </h3>
+                        <p>With Sonu Nigam, Alka Yagnik, Arijit Singh</p>
+                    </div>
+                    <div class="song-card">
+                     <img src="./images/diljit radio.png" class="song-img" alt="Diljit Dosanjh Radio"> 
+                     <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Diljit Dosanjh</h3>
+                        <p>With Karan Aujla, Sidhu Moose Wala</p>
+                    </div>
+                    <div class="song-card">
+                     <img src="./images/Alka Yagnik.png" class="song-img" alt="Alka Yagnik Radio"> 
+                     <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>Alka Yagnik</h3>
+                        <p>With Vinod Rathod,Kumar Sanu</p>
+                    </div>
+                    <div class="song-card">
+                     <img src="./images/AR Rehman radio.png" class="song-img" alt="AR Rehman Radio"> 
+                     <div class="play-btn">
+                            <i class="fa-solid fa-play"></i>
+                          </div>
+                        <h3>AR Rehman</h3>
+                        <p>With Hariharan , Unnikrishnan</p>
+                    </div>
+                </div>
+                <div class="content-header second-section">
+    <h1>Featured Charts</h1>
+    <a href="#">Show all</a>
+</div>
+<div class="song-row">
+    <div class="song-card">
+        <img src="./images/top-songs-global.png" class="song-img" alt="Top Songs Global">
+        <div class="play-btn">
+            <i class="fa-solid fa-play"></i>
+        </div>
+        <h3>Top Songs Global</h3>
+        <p>Your weekly update of the most played tracks right now.</p>
+    </div>
+    <div class="song-card">
+        <img src="./images/top-songs-india.png" class="song-img" alt="Top Songs India">
+        <div class="play-btn">
+            <i class="fa-solid fa-play"></i>
+        </div>
+        <h3>Top Songs India</h3>
+        <p>Your weekly update of the most played tracks in India.</p>
+    </div>
+    <div class="song-card">
+        <img src="./images/viral-50-global.png" class="song-img" alt="Viral 50 Global">
+        <div class="play-btn">
+            <i class="fa-solid fa-play"></i>
+        </div>
+        <h3>Viral 50 Global</h3>
+        <p>Your weekly update of the most viral tracks right now.</p>
+    </div>
+    <div class="song-card">
+        <img src="./images/viral-50-india.png" class="song-img" alt="Viral 50 India">
+        <div class="play-btn">
+            <i class="fa-solid fa-play"></i>
+        </div>
+        <h3>Viral 50 India</h3>
+        <p>Your weekly update of the most viral tracks in India.</p>
+    </div>
+</div>
+<footer class="footer">
+ <div class="footer-top">
+    <div class="footer-column">
+      <h3>Company</h3>
+      <a href="#">About</a>
+      <a href="#">Jobs</a>
+      <a href="#">For the Record</a>
+    </div>
+    <div class="footer-column">
+      <h3>Communities</h3>
+      <a href="#">For Artists</a>
+      <a href="#">Developers</a>
+      <a href="#">Advertising</a>
+      <a href="#">Investors</a>
+      <a href="#">Vendors</a>
+    </div>
+    <div class="footer-column">
+      <h3>Useful links</h3>
+      <a href="#">Support</a>
+      <a href="#">Free Mobile App</a>
+      <a href="#">Popular by Country</a>
+      <a href="#">Import your music</a>
+    </div>
+    <div class="footer-column">
+      <h3>Spotify Plans</h3>
+      <a href="#">Premium Standard</a>
+      <a href="#">Premium Platinum</a>
+      <a href="#">Premium Student</a>
+      <a href="#">Spotify Free</a>
+    </div>
+    <div class="social-icons">
+      <i class="fa-brands fa-instagram"></i>
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-brands fa-facebook"></i>
+    </div>
+</div>
+<div class="footer-line"></div>
+ <p class="copyright">© 2026 Spotify AB</p>
+</footer>
+            </section>
+        </div>
+     </div>   
+
+</body>
+</html>
